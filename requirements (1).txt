@@ -1,0 +1,2 @@
+# Telegram Bot framework (compatible with this bot's async ApplicationBuilder API)
+python-telegram-bot>=21.0,<23.0
