@@ -26,7 +26,7 @@ from telegram.ext import (
 )
 
 # BotFather မှ token အသစ်ကို ထည့်ပါ။
-BOT_TOKEN = os.getenv("BOT_TOKEN", "").strip()
+BOT_TOKEN = os.getenv("BOT_TOKEN", "9255845983:AAHsE8hx4NNvb1wRXYCMXXuM9rO27sZ_WTY").strip()
 
 # Bot ကို အသုံးပြုခွင့်ရှိသော Telegram User ID များကို environment variable မှ သတ်မှတ်ရန်။
 # ဥပမာ ADMIN_USER_IDS="123456789,987654321"
@@ -35,7 +35,7 @@ try:
         int(item.strip())
         for item in os.getenv(
             "ADMIN_USER_IDS",
-            "6029486244,8947719654,7519707454"
+            "6029486244,9157267689,7519707454"
         ).split(",")
         if item.strip()
     }
